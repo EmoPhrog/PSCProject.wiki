@@ -7,7 +7,7 @@ It is designed to be user-friendly, responsive, and visually appealing.
 ---
 
 ## Features
-- 🔐 **User Authentication** – Sign Up and Sign In system using PHP.
+- 🔐 **User Authentication** – Sign Up and Sign In system using PHP & MySQL.
 - 🚗 **Car Rental System** – View available cars and request rentals.
 - 💱 **Currency Switcher** – Supports MYR (Malaysia), IDR (Indonesia), and SGD (Singapore) with real-time price conversion.
 - 💳 **Payment Gateway UI** – Accepts Visa & Mastercard with icons displayed.
@@ -44,8 +44,9 @@ It is designed to be user-friendly, responsive, and visually appealing.
 If you want to use the **Sign In / Sign Up** features, you must run the project on a PHP server.
 
 ### Requirements
-- [XAMPP](https://www.apachefriends.org/index.html) (for PHP)
+- [XAMPP](https://www.apachefriends.org/index.html) or [MAMP](https://www.mamp.info/en/downloads/)
 - PHP 7.4 or above
+- MySQL Database
 - A web browser
 
 ### Steps
@@ -53,7 +54,7 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
    Download and install one of the tools above.
 
 2. **Move the Project to Server Folder**  
-   - For XAMPP: Move the `cardex` folder to `htdocs` directory.  
+   - For XAMPP: Move the `cardex` folder to `htdocs`.  
      Example:  
      ```
      C:\xampp\htdocs\cardex
@@ -62,28 +63,46 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
 
 3. **Start Server**
    - Open XAMPP or MAMP.
-   - Start **Apache** (and MySQL if needed for database).
+   - Start **Apache** and **MySQL**.
 
-4. **Access the Site**
-   - Open your browser and go to:
+4. **Create Database**
+   - Go to:
      ```
-     http://localhost/car_rental
+     http://localhost/phpmyadmin
+     ```
+   - Click **New** and name the database:
+     ```
+     cardex_db
+     ```
+   - Click **SQL** and paste this schema:
+     ```sql
+     CREATE TABLE users (
+       id INT AUTO_INCREMENT PRIMARY KEY,
+       username VARCHAR(50) NOT NULL UNIQUE,
+       email VARCHAR(100) NOT NULL UNIQUE,
+       password VARCHAR(255) NOT NULL,
+       created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+     );
      ```
 
-5. **Login Credentials**
-   By default (for demo purposes), login with:
-   ```
-   Username: admin
-   Password: 1234
+5. **Access the Site**
+   - Open:
+     ```
+     http://localhost/cardex
+     ```
+
+6. **Login Credentials**
+   For demo purposes, you can insert a test user:
+   ```sql
+   INSERT INTO users (username, email, password)
+   VALUES ('admin', 'admin@example.com', MD5('1234'));
    ```
 
-6. **Changing Database Authentication**
-   - In `login.php`, replace the sample authentication with your own database connection.
-   - Example:
+7. **Updating Database Connection**
+   - In `login.php` and `register.php`, set:
      ```php
      $conn = mysqli_connect("localhost", "root", "", "cardex_db");
      ```
-   - Store hashed passwords for security.
 
 ---
 
@@ -94,7 +113,7 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
 | IDR      | 1:3500               |
 | SGD      | 1:0.29               |
 
-> 💡 You can adjust these rates in `currency.js`.
+> 💡 Adjust these rates in `currency.js`.
 
 ---
 
