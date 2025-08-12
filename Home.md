@@ -43,17 +43,17 @@ It is designed to be user-friendly, responsive, and visually appealing.
 If you want to use the **Sign In / Sign Up** features, you must run the project on a PHP server.
 
 ### Requirements
-- [XAMPP](https://www.apachefriends.org/index.html) or [MAMP](https://www.mamp.info/en/downloads/)
+- [XAMPP](https://www.apachefriends.org/index.html)
 - PHP 7.4 or above
 - MySQL Database
 - A web browser
 
 ### Steps
-1. **Install XAMPP or MAMP**  
-   Download and install one of the tools above.
+1. **Install XAMPP**  
+   Download and install the tools above.
 
 2. **Move the Project to Server Folder**  
-   - For XAMPP: Move the `PSCProject` folder to `htdocs`.  
+   - Move the `PSCProject` folder to `htdocs`.  
      Example:  
      ```
      C:\xampp\htdocs\PSCProject
@@ -62,6 +62,7 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
 3. **Start Server**
    - Open XAMPP
    - Start **Apache**.
+   - Start **MySQL**.
 
 4. **Create Database**
    - Go to:
