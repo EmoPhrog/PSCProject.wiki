@@ -12,6 +12,7 @@ It is designed to be user-friendly, responsive, and visually appealing.
 - 💱 **Currency Switcher** – Supports MYR (Malaysia), IDR (Indonesia), and SGD (Singapore) with real-time price conversion.
 - 💳 **Payment Gateway UI** – Accepts Visa & Mastercard with icons displayed.
 - 🔍 **Search Bar with Icon** – Quickly find vehicles.
+- 🛠 **Admin Page** – Admin login with username and password to manage car listings and site content.
 
 ---
 
