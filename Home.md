@@ -70,6 +70,10 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
      ```
      http://localhost/phpmyadmin
      ```
+   - Create **database**:
+     ```
+     Create user and payment_system database
+     ```
    - Click **Import** and Press **Choose File**:
      ```
      Choose user.sql and payment_system.sql
