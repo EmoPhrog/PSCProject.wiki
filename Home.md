@@ -27,19 +27,6 @@ It is designed to be user-friendly, responsive, and visually appealing.
 
 ---
 
-## Usage
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/username/cardex.git
-   cd cardex
-   ```
-2. Open `index.php` in your browser.
-3. Sign up or log in before renting a car.
-4. Use the currency dropdown (with flags) to switch between MYR, IDR, and SGD.
-5. Proceed to payment using Visa or Mastercard.
-
----
-
 ## Setup & Installation (Localhost with PHP)
 If you want to use the **Sign In / Sign Up** features, you must run the project on a PHP server.
 
@@ -51,13 +38,14 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
 
 ### Steps
 1. **Install XAMPP**  
-   Download and install the tools above.
+   - Download and install the tools above.
+   - Rename it from **"PSCProject-main"** to **"car_rental"**
 
 2. **Move the Project to Server Folder**  
-   - Move the `PSCProject` folder to `htdocs`.  
+   - Move the `car_rental` folder to `htdocs`.  
      Example:  
      ```
-     C:\xampp\htdocs\PSCProject
+     C:\xampp\htdocs\car_rental
      ```
 
 3. **Start Server**
@@ -74,7 +62,7 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
      ```
      Create user and payment_system database
      ```
-   - Click **Import** and Press **Choose File**:
+   - Click **Import** and Press **Choose File** for both database:
      ```
      Choose user.sql and payment_system.sql
      ```
@@ -82,7 +70,7 @@ If you want to use the **Sign In / Sign Up** features, you must run the project 
 5. **Access the Site**
    - Open:
      ```
-     http://localhost/PSCProject
+     localhost/car_rental
      ```
 
 6. **Updating Database Connection**
